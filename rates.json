@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-10T02:31:43Z",
-  "date": "10.12.2026",
+  "updated": "2026-12-10T22:06:24Z",
+  "date": "11.12.2026",
   "source": "https://tour-kurs.ru/",
   "operators": [
     {
       "id": "anex",
       "name": "Анекс Тур",
-      "usd": 88.18,
-      "eur": 95.64,
+      "usd": 88.15,
+      "eur": 95.91,
       "site": "https://anextour.ru/"
     },
     {
       "id": "bg",
       "name": "Библио-Глобус",
-      "usd": 88.59,
-      "eur": 96.09,
+      "usd": 88.57,
+      "eur": 96.36,
       "site": "https://bgoperator.ru/"
     },
     {
       "id": "intourist",
       "name": "Интурист",
-      "usd": 85.28,
-      "eur": 93.39,
+      "usd": 85.25,
+      "eur": 93.66,
       "site": "https://intourist.ru/"
     },
     {
@@ -34,29 +34,29 @@
     {
       "id": "loti",
       "name": "Лоти",
-      "usd": 85.36,
-      "eur": 92.58,
+      "usd": 85.34,
+      "eur": 92.85,
       "site": "https://loti.ru/"
     },
     {
       "id": "paks",
       "name": "Пакс",
       "usd": 86.1,
-      "eur": 93.4,
+      "eur": 93.65,
       "site": "https://paks.ru/"
     },
     {
       "id": "pegas",
       "name": "Пегас Туристик",
-      "usd": 88.38,
-      "eur": 95.86,
+      "usd": 88.36,
+      "eur": 96.13,
       "site": "https://pegast.ru/"
     },
     {
       "id": "rexpress",
       "name": "Русский Экспресс",
-      "usd": 86.11,
-      "eur": 93.4,
+      "usd": 86.09,
+      "eur": 93.66,
       "site": "https://r-express.ru/"
     },
     {
@@ -69,22 +69,22 @@
     {
       "id": "spacetravel",
       "name": "Спейс Тревел",
-      "usd": 85.28,
-      "eur": 92.49,
+      "usd": 85.25,
+      "eur": 92.76,
       "site": "https://space-travel.ru/"
     },
     {
       "id": "teztour",
       "name": "Тез Тур",
       "usd": 85.3,
-      "eur": 92.5,
+      "eur": 92.8,
       "site": "https://tez-tour.com/"
     },
     {
       "id": "funsun",
       "name": "Фан Сан",
-      "usd": 88.1,
-      "eur": 95.5,
+      "usd": 88.0,
+      "eur": 95.8,
       "site": "https://fstravel.com/"
     }
   ]
