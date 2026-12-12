@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:59:11Z",
+  "updated": "2026-12-12T05:16:48Z",
   "date": "12.12.2026",
   "source": "https://tour-kurs.ru/",
   "operators": [
@@ -27,8 +27,8 @@
     {
       "id": "coral",
       "name": "Корал Тревел",
-      "usd": 88.23,
-      "eur": 96.0,
+      "usd": 88.26,
+      "eur": 95.8,
       "site": "https://coral.ru/"
     },
     {
@@ -62,8 +62,8 @@
     {
       "id": "sunmar",
       "name": "Санмар",
-      "usd": 88.23,
-      "eur": 96.0,
+      "usd": 88.26,
+      "eur": 95.8,
       "site": "https://sunmar.ru/"
     },
     {
