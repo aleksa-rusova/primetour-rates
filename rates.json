@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T17:27:25Z",
-  "date": "18.12.2026",
+  "updated": "2026-12-21T14:30:46Z",
+  "date": "21.12.2026",
   "source": "https://tour-kurs.ru/",
   "operators": [
     {
@@ -14,7 +14,7 @@
       "id": "bg",
       "name": "Библио-Глобус",
       "usd": 89.29,
-      "eur": 95.63,
+      "eur": 95.64,
       "site": "https://bgoperator.ru/"
     },
     {
@@ -41,7 +41,7 @@
     {
       "id": "paks",
       "name": "Пакс",
-      "usd": 86.78,
+      "usd": 86.8,
       "eur": 92.95,
       "site": "https://paks.ru/"
     },
@@ -55,8 +55,8 @@
     {
       "id": "rexpress",
       "name": "Русский Экспресс",
-      "usd": 86.79,
-      "eur": 92.96,
+      "usd": 85.95,
+      "eur": 92.07,
       "site": "https://r-express.ru/"
     },
     {
@@ -76,15 +76,15 @@
     {
       "id": "teztour",
       "name": "Тез Тур",
-      "usd": 85.95,
-      "eur": 92.06,
+      "usd": 86.0,
+      "eur": 92.1,
       "site": "https://tez-tour.com/"
     },
     {
       "id": "funsun",
       "name": "Фан Сан",
-      "usd": 88.75,
-      "eur": 95.06,
+      "usd": 88.8,
+      "eur": 95.1,
       "site": "https://fstravel.com/"
     }
   ]
