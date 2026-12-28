@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T15:48:26Z",
-  "date": "28.12.2026",
+  "updated": "2026-12-28T22:02:38Z",
+  "date": "29.12.2026",
   "source": "https://tour-kurs.ru/",
   "operators": [
     {
@@ -27,8 +27,8 @@
     {
       "id": "coral",
       "name": "Корал Тревел",
-      "usd": 87.38,
-      "eur": 93.46,
+      "usd": 87.31,
+      "eur": 93.38,
       "site": "https://coral.ru/"
     },
     {
@@ -42,7 +42,7 @@
       "id": "paks",
       "name": "Пакс",
       "usd": 85.25,
-      "eur": 91.18,
+      "eur": 91.15,
       "site": "https://paks.ru/"
     },
     {
@@ -56,14 +56,14 @@
       "id": "rexpress",
       "name": "Русский Экспресс",
       "usd": 84.44,
-      "eur": 90.31,
+      "eur": 90.3,
       "site": "https://r-express.ru/"
     },
     {
       "id": "sunmar",
       "name": "Санмар",
-      "usd": 87.38,
-      "eur": 93.46,
+      "usd": 87.31,
+      "eur": 93.38,
       "site": "https://sunmar.ru/"
     },
     {
@@ -76,15 +76,15 @@
     {
       "id": "teztour",
       "name": "Тез Тур",
-      "usd": 84.43,
+      "usd": 84.4,
       "eur": 90.3,
       "site": "https://tez-tour.com/"
     },
     {
       "id": "funsun",
       "name": "Фан Сан",
-      "usd": 87.19,
-      "eur": 93.23,
+      "usd": 85.3,
+      "eur": 91.2,
       "site": "https://fstravel.com/"
     }
   ]
