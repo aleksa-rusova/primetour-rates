@@ -1,90 +1,90 @@
 {
-  "updated": "2026-12-28T22:02:38Z",
+  "updated": "2026-12-29T14:41:08Z",
   "date": "29.12.2026",
   "source": "https://tour-kurs.ru/",
   "operators": [
     {
       "id": "anex",
       "name": "Анекс Тур",
-      "usd": 87.3,
-      "eur": 93.37,
+      "usd": 87.42,
+      "eur": 93.33,
       "site": "https://anextour.ru/"
     },
     {
       "id": "bg",
       "name": "Библио-Глобус",
-      "usd": 87.71,
-      "eur": 93.81,
+      "usd": 87.83,
+      "eur": 93.77,
       "site": "https://bgoperator.ru/"
     },
     {
       "id": "intourist",
       "name": "Интурист",
-      "usd": 84.43,
-      "eur": 91.18,
+      "usd": 84.54,
+      "eur": 91.14,
       "site": "https://intourist.ru/"
     },
     {
       "id": "coral",
       "name": "Корал Тревел",
-      "usd": 87.31,
-      "eur": 93.38,
+      "usd": 87.5,
+      "eur": 93.42,
       "site": "https://coral.ru/"
     },
     {
       "id": "loti",
       "name": "Лоти",
-      "usd": 84.51,
-      "eur": 90.39,
+      "usd": 84.62,
+      "eur": 90.35,
       "site": "https://loti.ru/"
     },
     {
       "id": "paks",
       "name": "Пакс",
-      "usd": 85.25,
-      "eur": 91.15,
+      "usd": 85.36,
+      "eur": 91.14,
       "site": "https://paks.ru/"
     },
     {
       "id": "pegas",
       "name": "Пегас Туристик",
-      "usd": 87.51,
-      "eur": 93.59,
+      "usd": 87.62,
+      "eur": 93.55,
       "site": "https://pegast.ru/"
     },
     {
       "id": "rexpress",
       "name": "Русский Экспресс",
-      "usd": 84.44,
-      "eur": 90.3,
+      "usd": 84.55,
+      "eur": 90.27,
       "site": "https://r-express.ru/"
     },
     {
       "id": "sunmar",
       "name": "Санмар",
-      "usd": 87.31,
-      "eur": 93.38,
+      "usd": 87.5,
+      "eur": 93.42,
       "site": "https://sunmar.ru/"
     },
     {
       "id": "spacetravel",
       "name": "Спейс Тревел",
-      "usd": 84.43,
-      "eur": 90.3,
+      "usd": 84.54,
+      "eur": 90.27,
       "site": "https://space-travel.ru/"
     },
     {
       "id": "teztour",
       "name": "Тез Тур",
-      "usd": 84.4,
-      "eur": 90.3,
+      "usd": 84.54,
+      "eur": 90.27,
       "site": "https://tez-tour.com/"
     },
     {
       "id": "funsun",
       "name": "Фан Сан",
-      "usd": 85.3,
-      "eur": 91.2,
+      "usd": 85.5,
+      "eur": 91.3,
       "site": "https://fstravel.com/"
     }
   ]
