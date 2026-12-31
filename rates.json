@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T19:07:18Z",
-  "date": "30.12.2026",
+  "updated": "2026-12-31T14:00:08Z",
+  "date": "31.12.2026",
   "source": "https://tour-kurs.ru/",
   "operators": [
     {
@@ -41,8 +41,8 @@
     {
       "id": "paks",
       "name": "Пакс",
-      "usd": 86.32,
-      "eur": 92.03,
+      "usd": 86.3,
+      "eur": 92.05,
       "site": "https://paks.ru/"
     },
     {
@@ -69,22 +69,22 @@
     {
       "id": "spacetravel",
       "name": "Спейс Тревел",
-      "usd": 85.49,
-      "eur": 91.15,
+      "usd": 86.32,
+      "eur": 92.04,
       "site": "https://space-travel.ru/"
     },
     {
       "id": "teztour",
       "name": "Тез Тур",
-      "usd": 85.49,
-      "eur": 91.16,
+      "usd": 85.5,
+      "eur": 91.2,
       "site": "https://tez-tour.com/"
     },
     {
       "id": "funsun",
       "name": "Фан Сан",
-      "usd": 86.36,
-      "eur": 92.1,
+      "usd": 88.3,
+      "eur": 94.1,
       "site": "https://fstravel.com/"
     }
   ]
