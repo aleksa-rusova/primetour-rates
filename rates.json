@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T19:35:14Z",
-  "date": "31.12.2026",
+  "updated": "2027-01-01T14:39:28Z",
+  "date": "01.01.2027",
   "source": "https://tour-kurs.ru/",
   "operators": [
     {
@@ -74,18 +74,18 @@
       "site": "https://space-travel.ru/"
     },
     {
-      "id": "teztour",
-      "name": "Тез Тур",
-      "usd": 85.5,
-      "eur": 91.2,
-      "site": "https://tez-tour.com/"
-    },
-    {
       "id": "funsun",
       "name": "Фан Сан",
       "usd": 88.3,
       "eur": 94.1,
       "site": "https://fstravel.com/"
+    },
+    {
+      "id": "pac",
+      "name": "PAC Group",
+      "usd": 87.1529,
+      "eur": 92.9225,
+      "site": "https://www.pac.ru/"
     }
   ]
 }
